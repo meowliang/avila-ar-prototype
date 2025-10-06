@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/avila-ar-prototype/static/css/main.f855e6bc.css",
+    "main.js": "/avila-ar-prototype/static/js/main.afae5489.js",
+    "static/js/453.a6ff0fce.chunk.js": "/avila-ar-prototype/static/js/453.a6ff0fce.chunk.js",
+    "index.html": "/avila-ar-prototype/index.html",
+    "main.f855e6bc.css.map": "/avila-ar-prototype/static/css/main.f855e6bc.css.map",
+    "main.afae5489.js.map": "/avila-ar-prototype/static/js/main.afae5489.js.map",
+    "453.a6ff0fce.chunk.js.map": "/avila-ar-prototype/static/js/453.a6ff0fce.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.afae5489.js"
+  ]
+}
